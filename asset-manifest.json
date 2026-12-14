@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/shift/static/css/main.7f7435f1.css",
+    "main.js": "/shift/static/js/main.d1cdb626.js",
+    "index.html": "/shift/index.html",
+    "main.7f7435f1.css.map": "/shift/static/css/main.7f7435f1.css.map",
+    "main.d1cdb626.js.map": "/shift/static/js/main.d1cdb626.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f7435f1.css",
+    "static/js/main.d1cdb626.js"
+  ]
+}
