@@ -1,0 +1,12 @@
+SHIFT Google Sheets 연동 체크리스트
+
+[ ] Google Sheets 생성
+[ ] Apps Script에 google-apps-script/Code.gs 붙여넣기
+[ ] setupSheet 1회 실행
+[ ] 웹 앱으로 배포
+[ ] /exec URL 복사
+[ ] .env의 REACT_APP_SCRIPT_URL에 실제 URL 입력
+[ ] npm start 재실행
+[ ] 테스트 신청
+[ ] Beta Applicants 시트에 데이터 저장 확인
+[ ] GitHub Pages 배포 전 실제 URL이 들어간 .env는 커밋하지 않기
